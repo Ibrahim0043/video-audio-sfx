@@ -1,0 +1,6 @@
+{
+  "name": "video-audio-sfx",
+  "displayName": "Video Audio & SFX Pipeline",
+  "version": "1.0.0",
+  "description": "Always-on workflow rule enforcing real recorded SFX (Openverse + Real SFX) and audio listening/critique (Earshot) for every video."
+}
